@@ -16,7 +16,7 @@ I focus on keeping classic multiplayer games alive by rebuilding legacy server b
 
 ### 🎖️ Featured Battlefield 2 Projects
 
-#### 📊 [bf2-leaderboard](https://github.com) *(add `/TresIqus94/bf2-leaderboard` to link)*
+#### 📊 [bf2-leaderboard](https://github.com/TresIqus94/bf2-leaderboard)
 > **Modernized BF2Sclone & Live Server Telemetry**
 
 A ground-up Next.js and Tailwind CSS rewrite of the classic `bf2sclone` leaderboard from `bf2stats v2.9.4`.
@@ -24,7 +24,7 @@ A ground-up Next.js and Tailwind CSS rewrite of the classic `bf2sclone` leaderbo
 - 📡 **Live Server Queries:** Real-time player counts, map rotation, and server status powered by GameDig.
 - 🔗 **ASP Sync:** Integrates directly with `bf2-asp-service` to reflect live weapon unlock modes.
 
-#### ⚙️ [bf2-asp-service](https://github.com) *(add `/TresIqus94/bf2-asp-service` to link)*
+#### ⚙️ [bf2-asp-service](https://github.com/TresIqus94/bf2-asp-service)
 > **Next.js Battlefield 2 ASP Stats Backend**
 
 A lightweight, modernized Next.js replacement for the legacy PHP BF2Statistics (`v2.9.4`) ASP backend.
