@@ -40,12 +40,13 @@ A lightweight, modernized Next.js replacement for the legacy PHP BF2Statistics (
 ┌──────────────────────┐       Stats Snapshots        ┌──────────────────────┐
 │   BF2 Game Server    │ ───────────────────────────► │   bf2-asp-service    │
 │  (Whitelisted IPs)   │                              │  (Next.js • :3001)   │
-└──────────────────────┘                              └──────────┬───────────┘
-           │                                                     │
-           │ Live Server Query (GameDig)                         │ Read / Write
-           ▼                                                     ▼
-┌──────────────────────┐         Unlock Status        ┌──────────────────────┐
-│   bf2-leaderboard    │ ◄──────────────────────────► │   MySQL / MariaDB    │
+└──────────┬───────────┘                              └──────▲─────────┬─────┘
+           │                                                 │         │
+           │ Live Query                        Unlock Config │         │ Write Stats
+           │ (GameDig)                                 (API) │         │
+           ▼                                                 │         ▼
+┌──────────────────────┐         Player Stats         ┌──────────────────────┐
+│   bf2-leaderboard    │ ◄─────────────────────────── │   MySQL / MariaDB    │
 │  (Next.js • :3000)   │                              │   (bf2stats 2.9.4)   │
 └──────────────────────┘                              └──────────────────────┘
 ```
